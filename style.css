@@ -1,0 +1,156 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  background: #0b0f19;
+  color: white;
+}
+
+.sidebar {
+  width: 260px;
+  min-height: 100vh;
+  background: #111827;
+  padding: 20px;
+  border-right: 1px solid #1f2937;
+}
+
+.sidebar h1 {
+  color: #8b5cf6;
+  font-size: 3rem;
+}
+
+.discord-box {
+  margin-top: 20px;
+  background: #1f2937;
+  padding: 15px;
+  border-radius: 16px;
+}
+
+.discord-box input,
+.discord-box button {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.nav {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.nav button,
+button {
+  background: #8b5cf6;
+  border: none;
+  padding: 12px;
+  color: white;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#search {
+  width: 320px;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: #1f2937;
+  color: white;
+}
+
+.status {
+  background: #14532d;
+  padding: 10px 14px;
+  border-radius: 10px;
+}
+
+.grid {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(320px,1fr));
+  gap: 20px;
+}
+
+.card {
+  background: rgba(17,24,39,0.95);
+  border: 1px solid #374151;
+  border-radius: 18px;
+  padding: 20px;
+  backdrop-filter: blur(12px);
+}
+
+.wide {
+  grid-column: span 2;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.item img {
+  width: 48px;
+  height: 48px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border-bottom: 1px solid #374151;
+  padding: 12px;
+}
+
+th {
+  color: #8b5cf6;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #0f172a;
+  color: white;
+  margin-top: 10px;
+}
+
+.activity {
+  padding-left: 20px;
+}
+
+@media (max-width: 900px) {
+  body {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .wide {
+    grid-column: span 1;
+  }
+}
